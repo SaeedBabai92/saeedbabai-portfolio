@@ -1,27 +1,22 @@
 @page "/"
-
-@using System.Globalization
 @namespace Portfolio.Web.Pages
 @addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 @{
     Layout = null;
 }
 <!DOCTYPE html>
-<html lang="@CultureInfo.CurrentUICulture.TwoLetterISOLanguageName">
-
+<html lang="fi">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <title>Saeed Babai | Ohjelmistokehitys ja testaus</title>
+    <meta name="description" content="Saeed Babain omat projektit ja kokemus ohjelmistokehityksestä ja testauksesta." />
     <base href="~/" />
     <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="Portfolio.Web.styles.css" />
 </head>
-
 <body>
-    <app>
-        <component type="typeof(App)" render-mode="ServerPrerendered" />
-    </app>
+    <component type="typeof(App)" render-mode="ServerPrerendered" />
     <script src="_framework/blazor.server.js"></script>
 </body>
-
 </html>
