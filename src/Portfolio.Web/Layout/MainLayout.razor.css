@@ -1,37 +1,21 @@
-/* TODO: Replace placeholder layout styles with final design. */
-.main-layout {
-    display: grid;
-    grid-template-columns: 260px 1fr;
+.shell {
+    width: min(56rem, 90%);
+    margin: auto;
+    display: flex;
+    flex-direction: column;
     min-height: 100vh;
-    background-color: #f5f7fb;
 }
 
-.main-layout__body {
-    padding: 2rem;
+main {
+    padding-block: clamp(2.5rem, 8vw, 5.5rem);
+    flex: 1;
+    outline: none;
 }
 
-.main-layout__header {
-    margin-bottom: 2rem;
-}
-
-.main-layout__subtitle {
-    margin-top: 0.5rem;
-    color: #4a5568;
-}
-
-.main-layout__content {
-    background-color: #ffffff;
-    border-radius: 0.75rem;
-    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
-    padding: 2rem;
-}
-
-@media (max-width: 992px) {
-    .main-layout {
-        grid-template-columns: 1fr;
-    }
-
-    .main-layout__body {
-        padding: 1.5rem;
-    }
+footer {
+    border-top: 1px solid var(--edge);
+    padding-block: 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
 }

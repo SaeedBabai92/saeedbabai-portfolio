@@ -1,28 +1,36 @@
-# Portfolio
+# Saeed Babai · Software development and testing
 
-Moderni Blazor Server -pohjainen työnhakuportfolio, joka asettaa kerrosarkkitehtuurin valmiiksi jatkokehitystä varten. Tavoitteena on pitää ratkaisu kevyenä nyt, mutta antaa selkeät paikat liiketoimintalogiikalle, tietokannalle ja rajapinnoille myöhemmin.
+I work with C#, ASP.NET and SQL. My background also includes production support and test automation for Android applications. This repository contains my personal portfolio, built with Blazor Server. The pages are in Finnish.
 
-## Rakenne
-- `src/Portfolio.Web` – selainkerros (feature-pohjaiset sivut, lokalisointi, layoutit)
-- `src/Portfolio.Application` – sovelluslogiikan rajapinnat ja palvelut
-- `src/Portfolio.DAL` – tietokerroksen varaus (EF Core InMemory placeholder, repository-rata)
-- `src/Portfolio.Contracts` – DTO:t, enumit ja abstrahoidut sopimukset kerrosten välillä
+## Selected projects
 
-## Kehittäjän pikaohje
-1. Asenna .NET SDK 8.0 tai uudempi.
-2. Suorita `dotnet restore` ja `dotnet build` ratkaisun juuresta varmistaaksesi asetukset.
-3. Aja sovellus komennolla `dotnet run --project src/Portfolio.Web/Portfolio.Web.csproj` tai käytä VS Code F5 -komentosarjaa.
-4. Selain avautuu osoitteeseen `https://localhost:7267` (launchSettings asettaa myös HTTP-portin 5147).
+### [KuittiFlow](https://github.com/SaeedBabai92/kuittiflow)
 
-## Lokalisaatio
-- Oletuskulttuuri: `fi-FI`, fallback: `en-US`.
-- Yhteiset tekstit `Resources/SharedResource(.resx/.fi.resx)` ja sivukohtaiset resurssit `Features/<Feature>/<Feature>Page.*.resx`.
-- TODO: siirrä kulttuuriasetukset ja siemen-data oikeaan tietokantaan, kun ympäristöt on päätetty.
+A browser-based receipt tracker for comparing weekly and monthly spending. The public demo stores purchases in the browser. The local version includes an ASP.NET Core API that reads receipt images with Tesseract.
 
-## Seuraavat askeleet
-- Korvaa placeholder-palvelut oikealla datahaulla (DAL + ulkoiset integraatiot).
-- Rakenna validoinnit ja mapperit, kun DTO:t tarkentuvat.
-- Laajenna UI-tyylejä design systemin mukaisiksi ennen tuotantojulkaisua.
+**[Open the KuittiFlow demo](https://saeedbabai92.github.io/kuittiflow/)**
 
-## Navbar
-This branch initializes the Navbar feature.
+### [Task list](https://github.com/SaeedBabai92/todolist)
+
+A React exercise in managing state and persisting it in the browser. Add tasks, set deadlines and mark tasks as complete.
+
+## Run the portfolio
+
+Install the .NET 8 SDK. From the repository root, run the following commands.
+
+```sh
+dotnet build Portfolio.sln -c Release
+dotnet run --project src/Portfolio.Web --launch-profile https
+```
+
+Open [the local portfolio](https://localhost:7267). On a new development machine you may need to trust the ASP.NET Core development certificate.
+
+## Structure
+
+- [Pages](src/Portfolio.Web/Features) cover home, projects, background and contact details.
+- [MainLayout](src/Portfolio.Web/Layout/MainLayout.razor) and [NavMenu](src/Portfolio.Web/Components/Navigation/NavMenu.razor) provide shared navigation and layout.
+- [Global styles](src/Portfolio.Web/wwwroot/css/global.css) set the palette and type. Component-specific styles live next to their Razor files.
+
+The site renders content from Razor components. The solution also contains application, contracts and data-access projects for future extensions. Running the portfolio requires no database.
+
+[GitHub profile](https://github.com/SaeedBabai92) · [MIT license](LICENSE)

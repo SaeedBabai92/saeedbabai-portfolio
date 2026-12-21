@@ -1,71 +1,98 @@
-/*
-    global.css
-    =============
-    Global CSS variables, color palette, and base element resets.
-    This file should only contain variables and resets, not layout or component rules.
-    
-    Author: [Your Name]
-    Last updated: [Date]
-*/
-
 :root {
-    /* === Colors === */
-    --color-bg: #0a192f;
-    --color-bg-light: #233554;
-    --color-primary: #64ffda;
-    --color-secondary: #8892b0;
-    --color-heading: #ccd6f6;
-    --color-text: #8892b0;
-    --color-focus: #64ffda;
-    --color-white: #fff;
-    --color-black: #000;
-    
-    /* === Typography === */
-    --font-sans: 'Inter', 'San Francisco', 'SF Pro Text', -apple-system, system-ui, sans-serif;
-    --font-mono: 'Fira Mono', 'SF Mono', 'Roboto Mono', monospace;
-    --fz-base: 16px;
-    --fz-lg: 18px;
-    --fz-xl: 24px;
-    --fz-heading: 32px;
-    --border-radius: 4px;
-    --transition: 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+    color-scheme: dark;
+    --ink: #edf5ff;
+    --muted: #b6c7d9;
+    --accent: #76eed0;
+    --surface: #0c1a29;
+    --edge: #304357;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: system-ui, sans-serif;
+    line-height: 1.65;
 }
 
-/* === Reset & Base === */
-html {
-    box-sizing: border-box;
-    font-size: 100%; /* 16px base for easy rem scaling */
-    scroll-behavior: smooth;
-    background: var(--color-bg);
-    color: var(--color-text);
-}
 *, *::before, *::after {
-    box-sizing: inherit;
+    box-sizing: border-box;
 }
-body {
+
+body, h1, h2, p {
     margin: 0;
-    font-family: var(--font-sans);
-    font-size: var(--fz-base);
-    background: var(--color-bg);
-    color: var(--color-text);
-    min-height: 100vh;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
 }
 
-img, svg {
-    max-width: 100%;
-    display: block;
+h1, h2 {
+    line-height: 1.1;
+    letter-spacing: -.04em;
 }
 
-button, input, textarea, select {
-    font-family: inherit;
-    font-size: inherit;
+h1 {
+    font-size: clamp(2.6rem, 9vw, 5rem);
+    margin-bottom: 1.5rem;
 }
 
-::selection {
-    background: var(--color-primary);
-    color: var(--color-bg);
+h2 {
+    font-size: clamp(1.45rem, 4vw, 2rem);
+    margin: 2rem 0 .75rem;
 }
 
-/* === End global.css === */
+p {
+    color: var(--muted);
+    max-width: 62ch;
+    margin-bottom: 1.2rem;
+    font-size: 1.075rem;
+}
+
+.lead {
+    max-width: 54ch;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+}
+
+.eyebrow {
+    color: var(--accent);
+    font: 600 .85rem/1.6 ui-monospace, monospace;
+    letter-spacing: .045em;
+    margin-bottom: .7rem;
+}
+
+.eyebrow + h2 {
+    margin-top: 0;
+}
+
+a {
+    color: var(--accent);
+    font-weight: 600;
+    text-underline-offset: .25em;
+}
+
+a:hover {
+    color: white;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--surface);
+    border-radius: .4rem;
+    padding: .8rem 1.25rem;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: white;
+    color: var(--surface);
+}
+
+article {
+    margin-top: 2rem;
+    border-top: 1px solid var(--edge);
+    padding-top: 2rem;
+}
+
+article a {
+    display: inline-block;
+    margin: .25rem 1.25rem .25rem 0;
+}
