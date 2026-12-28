@@ -1,36 +1,32 @@
 # Saeed Babai · Software development and testing
 
-I work with C#, ASP.NET and SQL. My background also includes production support and test automation for Android applications. This repository contains my personal portfolio, built with Blazor Server. The pages are in Finnish.
+I build web applications with C#, ASP.NET and SQL. I also have experience supporting live applications and automating Android tests.
+
+[LinkedIn](https://www.linkedin.com/in/saeed-babai/) · [GitHub](https://github.com/SaeedBabai92)
 
 ## Selected projects
 
 ### [KuittiFlow](https://github.com/SaeedBabai92/kuittiflow)
 
-A browser-based receipt tracker for comparing weekly and monthly spending. The public demo stores purchases in the browser. The local version includes an ASP.NET Core API that reads receipt images with Tesseract.
+Compare spending by week or month. The [browser demo](https://saeedbabai92.github.io/kuittiflow/) lets you enter purchases by hand or try sample receipts. It keeps the data in your browser. The local version uses an ASP.NET Core API written in C# to read receipt images with Tesseract OCR.
 
-**[Open the KuittiFlow demo](https://saeedbabai92.github.io/kuittiflow/)**
+### [Virta](https://github.com/SaeedBabai92/virta-android)
 
-### [Task list](https://github.com/SaeedBabai92/todolist)
+An Android app for tracking travel expenses offline. Enter an expense in Vietnamese dong and see its value in euros. Virta saves the exchange rate with each entry, so rate changes don’t affect past expenses. The project includes automated tests.
 
-A React exercise in managing state and persisting it in the browser. Add tasks, set deadlines and mark tasks as complete.
+### [PlateStack](https://github.com/SaeedBabai92/PlateStack)
 
-## Run the portfolio
+Two apps built with React Native, Expo and SQLite. The food diary tracks portions and nutrients. The workout log records sets, reps, weights and supersets. Both support Finnish and English. [Try both apps in the demo](https://platestack-demo.featherychina7.chatgpt.site/).
 
-Install the .NET 8 SDK. From the repository root, run the following commands.
+## Run this portfolio
+
+The Finnish site uses Blazor Server and needs the .NET 8 SDK. It runs without a database. Run these commands from the repository root.
 
 ```sh
 dotnet build Portfolio.sln -c Release
 dotnet run --project src/Portfolio.Web --launch-profile https
 ```
 
-Open [the local portfolio](https://localhost:7267). On a new development machine you may need to trust the ASP.NET Core development certificate.
+Open [the local portfolio](https://localhost:7267). You may need to trust the ASP.NET Core development certificate.
 
-## Structure
-
-- [Pages](src/Portfolio.Web/Features) cover home, projects, background and contact details.
-- [MainLayout](src/Portfolio.Web/Layout/MainLayout.razor) and [NavMenu](src/Portfolio.Web/Components/Navigation/NavMenu.razor) provide shared navigation and layout.
-- [Global styles](src/Portfolio.Web/wwwroot/css/global.css) set the palette and type. Component-specific styles live next to their Razor files.
-
-The site renders content from Razor components. The solution also contains application, contracts and data-access projects for future extensions. Running the portfolio requires no database.
-
-[GitHub profile](https://github.com/SaeedBabai92) · [MIT license](LICENSE)
+[Pages](src/Portfolio.Web/Features) · [Layout](src/Portfolio.Web/Layout/MainLayout.razor) · [Styles](src/Portfolio.Web/wwwroot/css/global.css) · [MIT license](LICENSE)
