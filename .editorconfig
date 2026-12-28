@@ -7,4 +7,4 @@ insert_final_newline = true
 trim_trailing_whitespace = true
 
 [*.cs]
-file_header_template = Licensed under the MIT License.\n See LICENSE in the project root for license information.\n (c) {year} Saeed Babai ? https://github.com/youruser
+file_header_template = Licensed under the MIT License.\n See LICENSE in the project root for license information.\n (c) {year} Saeed Babai | https://github.com/SaeedBabai92
