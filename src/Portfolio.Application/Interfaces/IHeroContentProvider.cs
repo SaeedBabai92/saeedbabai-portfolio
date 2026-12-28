@@ -18,6 +18,5 @@ public interface IHeroContentProvider
     /// </summary>
     /// <param name="cancellationToken">Cancellation token.</param>
     /// <returns>Hero content DTO.</returns>
-    // TODO: Replace with richer hero response once CMS or database is connected.
     ValueTask<SampleDto> GetHeroAsync(CancellationToken cancellationToken = default);
 }

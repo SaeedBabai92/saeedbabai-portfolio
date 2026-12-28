@@ -15,14 +15,13 @@ namespace Portfolio.DAL;
 public static class DependencyInjection
 {
     /// <summary>
-    ///     Registers the EF Core context and repository placeholders.
+    ///     Registers the in-memory EF Core context and the resource repository.
     /// </summary>
     /// <param name="services">Service collection being built.</param>
     /// <param name="configuration">Application configuration (reserved for future use).</param>
     /// <returns>The same service collection for chaining.</returns>
     public static IServiceCollection AddDataAccessServices(this IServiceCollection services, IConfiguration configuration)
     {
-        // TODO: Move to persistent storage once connection strings are defined.
         services.AddDbContext<PortfolioDbContext>(options =>
             options.UseInMemoryDatabase("PortfolioPreview"));
 

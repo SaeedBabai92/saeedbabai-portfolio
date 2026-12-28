@@ -19,6 +19,5 @@ public interface IDemoResourceRepository
     /// </summary>
     /// <param name="cancellationToken">Cancellation token.</param>
     /// <returns>Resources found in the store.</returns>
-    // TODO: Expand with filters after schema is finalized.
     Task<IReadOnlyList<DemoResource>> GetAllAsync(CancellationToken cancellationToken = default);
 }

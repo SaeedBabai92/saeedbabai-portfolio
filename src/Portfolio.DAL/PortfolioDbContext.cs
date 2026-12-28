@@ -9,7 +9,7 @@ using Portfolio.DAL.Entities;
 namespace Portfolio.DAL;
 
 /// <summary>
-///     EF Core database context placeholder for the portfolio.
+///     EF Core context for portfolio resources.
 /// </summary>
 public class PortfolioDbContext : DbContext
 {
@@ -30,7 +30,6 @@ public class PortfolioDbContext : DbContext
     /// <inheritdoc />
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        // TODO: Apply configurations once additional entities exist.
         modelBuilder.ApplyConfiguration(new DemoResourceConfiguration());
         base.OnModelCreating(modelBuilder);
     }

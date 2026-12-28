@@ -7,7 +7,6 @@ namespace Portfolio.Contracts.Enums;
 /// <summary>
 ///     Represents a simplified experience band for showcased work.
 /// </summary>
-// TODO: Revisit experience bands based on actual project data.
 public enum ExperienceLevel
 {
     /// <summary>Experience has not been categorised.</summary>

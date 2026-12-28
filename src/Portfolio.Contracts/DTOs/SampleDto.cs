@@ -5,7 +5,7 @@
 namespace Portfolio.Contracts.DTOs;
 
 /// <summary>
-///     Placeholder projection for hero content before real data sources exist.
+///     Title and introduction for the portfolio.
 /// </summary>
 public sealed class SampleDto
 {
@@ -18,6 +18,4 @@ public sealed class SampleDto
     ///     Gets or sets the supporting message for the hero module.
     /// </summary>
     public string Summary { get; set; } = string.Empty;
-
-    // TODO: Extend with media references, call-to-action targets and metrics.
 }
