@@ -2,7 +2,7 @@
 
 I build web applications with C#, ASP.NET and SQL. I also have experience supporting live applications and automating Android tests.
 
-[LinkedIn](https://www.linkedin.com/in/saeed-babai/) · [GitHub](https://github.com/SaeedBabai92)
+[Live portfolio](https://saeedbabai92.github.io/saeedbabai-portfolio/) · [English version](https://saeedbabai92.github.io/saeedbabai-portfolio/?lang=en) · [LinkedIn](https://www.linkedin.com/in/saeed-babai/) · [GitHub](https://github.com/SaeedBabai92)
 
 ## Selected projects
 
@@ -18,7 +18,11 @@ An Android app for tracking travel expenses offline. Enter an expense in Vietnam
 
 Two apps built with React Native, Expo and SQLite. The food diary tracks portions and nutrients. The workout log records sets, reps, weights and supersets. Both support Finnish and English. [Try both apps in the demo](https://platestack-demo.featherychina7.chatgpt.site/).
 
-## Run this portfolio
+## Run the portfolio locally
+
+GitHub Pages serves the [static site](docs/) from the main branch. Open `docs/index.html` in a browser to try the examples. They use fixed values and run entirely on the page.
+
+### Blazor Server
 
 The Finnish site uses Blazor Server and needs the .NET 8 SDK. It runs without a database. Run these commands from the repository root.
 
