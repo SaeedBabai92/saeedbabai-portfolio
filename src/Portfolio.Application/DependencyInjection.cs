@@ -1,6 +1,6 @@
 // Licensed under the MIT License.
 // See LICENSE in the project root for license information.
-// (c) 2025 Saeed Babai ? https://github.com/youruser
+// (c) 2025 Saeed Babai | https://github.com/SaeedBabai92
 using Portfolio.Application;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
