@@ -21,7 +21,6 @@ internal sealed class DemoResourceRepository : IDemoResourceRepository
 
     public async Task<IReadOnlyList<DemoResource>> GetAllAsync(CancellationToken cancellationToken = default)
     {
-        // TODO: Apply projections or caching when dataset grows.
         return await _dbContext.Set<DemoResource>()
             .AsNoTracking()
             .ToListAsync(cancellationToken);

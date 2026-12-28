@@ -26,5 +26,4 @@ public sealed class DemoResource
     /// </summary>
     public string? Summary { get; set; }
 
-    // TODO: Expand entity with metadata, media, and ordering fields.
 }

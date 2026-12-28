@@ -9,6 +9,5 @@ namespace Portfolio.Web.Features.Resources;
 /// </summary>
 public sealed class SharedResource
 {
-    // TODO: Add strongly typed accessors if required later on.
 }
 

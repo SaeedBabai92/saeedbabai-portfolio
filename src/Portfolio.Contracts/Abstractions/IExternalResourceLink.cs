@@ -26,5 +26,4 @@ public interface IExternalResourceLink
     /// </summary>
     Uri? RepositoryUrl { get; }
 
-    // TODO: Extend with metadata such as tags once demos are curated.
 }

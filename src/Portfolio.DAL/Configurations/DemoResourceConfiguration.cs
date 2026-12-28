@@ -14,12 +14,11 @@ namespace Portfolio.DAL.Configurations;
 public sealed class DemoResourceConfiguration : IEntityTypeConfiguration<DemoResource>
 {
     /// <summary>
-    ///     Applies basic keys and constraints for <see cref="DemoResource"/> until the schema stabilises.
+    ///     Applies basic keys and constraints for <see cref="DemoResource"/>.
     /// </summary>
     /// <param name="builder">Entity builder.</param>
     public void Configure(EntityTypeBuilder<DemoResource> builder)
     {
-        // TODO: Tune configuration (indexes, constraints, seed data).
         builder.HasKey(resource => resource.Id);
         builder.Property(resource => resource.Name).HasMaxLength(200);
     }

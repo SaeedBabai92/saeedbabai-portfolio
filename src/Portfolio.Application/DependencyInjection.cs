@@ -23,7 +23,6 @@ public static class DependencyInjection
     /// <returns>The same service collection to allow chaining.</returns>
     public static IServiceCollection AddApplicationServices(this IServiceCollection services, IConfiguration configuration)
     {
-        // TODO: Register MediatR, caching, and pipeline behaviors when they exist.
         services.AddScoped<IHeroContentProvider, HeroContentProvider>();
 
         services.AddDataAccessServices(configuration);
