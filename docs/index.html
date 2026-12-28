@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saeed Babai · C# / .NET · Turku</title>
+  <meta name="description" content="Saeed Babai, ohjelmistokehittäjä Turusta. Tutustu C#-rajapintaan, Android-sovelluksiin ja automaattisiin testeihin.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="examples.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><strong>SB<span>.</span></strong> Turku, Finland</div>
+    <nav>
+      <a href="https://github.com/SaeedBabai92">GitHub</a>
+      <a href="https://www.linkedin.com/in/saeed-babai/">LinkedIn</a>
+      <a hidden id="language" href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <h1>Saeed Babai<span>.</span></h1>
+        <p class="role" data-en="Software developer · C# / .NET">Ohjelmistokehittäjä · C# / .NET</p>
+      </div>
+      <p data-en="I've developed and supported software for industrial production using C#, ASP.NET and SQL. I've also written automated tests for Android apps.">Olen kehittänyt ja ylläpitänyt teollisuuden tuotantojärjestelmiä. Työkaluinani ovat olleet C#, ASP.NET ja SQL. Olen myös automatisoinut Android-sovellusten testausta.</p>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2 data-en="Selected projects">Valitut projektit</h2>
+        <p hidden class="hint" data-en="Try the examples below with sample data.">Kokeile toimintoja esimerkkitiedoilla.</p>
+      </div>
+      <div class="projects">
+        <article>
+          <div class="preview blue">
+            <div class="slip" lang="fi">
+              <strong>Lähikauppa</strong>
+              <div><span>Maito</span> 1,29</div>
+              <div><span>Kahvi</span> 4,20</div>
+              <div><span>Alennus</span> −1,00</div>
+              <div class="total"><b>YHTEENSÄ</b> <b id="total">4,49 €</b></div>
+            </div>
+            <output id="result" data-en="Total matches">Summa täsmää</output>
+            <button type="button" id="receipt" hidden data-en="Change the total">Vaihda loppusummaa</button>
+          </div>
+          <div class="details">
+            <h3>KuittiFlow</h3>
+            <p class="tech">C# · ASP.NET Core · Tesseract OCR</p>
+            <p data-en="The local API reads Finnish receipts. It flags a total if it differs from the sum of the items by more than two cents. The browser demo uses sample receipts or manual entry.">Paikallinen rajapinta lukee kuitteja kuvista. Jos rivien ja loppusumman ero ylittää kaksi senttiä, se pyytää tarkistamaan kuitin. Selainversiossa voit käyttää esimerkkejä tai syöttää tiedot itse.</p>
+            <div class="links">
+              <a href="https://saeedbabai92.github.io/kuittiflow/" data-en="Open demo">Avaa demo</a>
+              <a href="https://github.com/SaeedBabai92/kuittiflow" data-en="Source">Koodi</a>
+              <a href="https://github.com/SaeedBabai92/kuittiflow/blob/main/backend/KuittiFlow.Tests/Program.cs#L40-L50" data-en="Tests">Testit</a>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <div class="preview green">
+            <div class="exchange">
+              <small data-en="Lunch in Vietnam">Lounas Vietnamissa</small>
+              <strong>60 000 <span>VND</span></strong>
+              <output id="cost">2,16 €</output>
+              <small id="rate" aria-live="polite" data-en="Card · 27,770 VND per euro">Kortti · 27 770 VND / €</small>
+            </div>
+            <button type="button" id="payment" hidden data-en="Switch to cash">Vaihda käteiseen</button>
+          </div>
+          <div class="details">
+            <h3>Virta</h3>
+            <p class="tech">Android · Java · JavaScript</p>
+            <p data-en="I wanted to track my travel budget in euros, even offline. Virta stores the rate with each purchase so later updates don't change past expenses. The example uses fixed rates.">Halusin seurata matkabudjettia euroissa myös ilman nettiä. Virta tallentaa kurssin jokaiselle ostokselle, joten kurssipäivitys ei muuta vanhoja kuluja. Esimerkissä on kiinteät testikurssit.</p>
+            <div class="links">
+              <a href="https://github.com/SaeedBabai92/virta-android#virta" data-en="Screenshots">Näyttökuvat</a>
+              <a href="https://github.com/SaeedBabai92/virta-android" data-en="Source">Koodi</a>
+              <a href="https://github.com/SaeedBabai92/virta-android/blob/main/docs/testing.md" data-en="Tests">Testit</a>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <div class="preview lilac">
+            <div class="portion">
+              <small data-en="Serving size">Annoskoko</small>
+              <div class="ring"><output id="grams">150 g</output></div>
+              <strong id="calories" aria-live="polite" data-en="180 kcal · 30 g protein">180 kcal · 30 g proteiinia</strong>
+            </div>
+            <button type="button" id="serving" hidden data-en="Try 200 g">Kokeile 200 g</button>
+          </div>
+          <div class="details">
+            <h3>PlateStack</h3>
+            <p class="tech">React Native · Expo · SQLite</p>
+            <p data-en="The food diary adjusts calories and protein to the serving size. The workout log tracks sets, reps and weights. I tested what happens when storage runs out during a restore.">Ruokapäiväkirja laskee energian ja proteiinin annoskoon mukaan. Treenipäiväkirjaan voi kirjata sarjat, toistot ja painot. Testasin myös, mitä tapahtuu, jos tila loppuu varmuuskopion palautuksen aikana.</p>
+            <div class="links">
+              <a href="https://platestack-demo.featherychina7.chatgpt.site/" data-en="Open demo">Avaa demo</a>
+              <a href="https://github.com/SaeedBabai92/PlateStack" data-en="Source">Koodi</a>
+              <a href="https://github.com/SaeedBabai92/PlateStack/blob/main/client/test/backup.test.mjs#L103-L111" data-en="Tests">Testit</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.linkedin.com/in/saeed-babai/" data-en="Contact me on LinkedIn">Ota yhteyttä LinkedInissä</a>
+    <a href="https://github.com/SaeedBabai92/saeedbabai-portfolio" data-en="Portfolio source">Portfolion lähdekoodi</a>
+  </footer>
+</body>
+</html>
